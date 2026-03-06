@@ -1,11 +1,11 @@
 from clase import repuestos
 
-class concecionario:
+class concesionario:
     def __init__(self):
-        self.productos =[[repuestos("llanta_unidad", "montaña",400000, 50  ),
-                          repuestos("llanta_unidad", "pista",500000, 100),
-                          repuestos("carenaje", "yamaha xt660",1200000, 40),
-                          repuestos("motor", "yamaha xt660",4000000, 0),]]
+        self.productos =[[repuestos("llanta_unidad", "montaña",400000, 5  ),
+                          repuestos("llanta_unidad", "pista",500000, 0),
+                          repuestos("carenaje", "yamaha xt660",1200000, 4),
+                          repuestos("motor", "yamaha xt660",4000000, 3),]]
     def productos_disponibles(self):
         productos_disponibles = []
         for i in range(len(self.productos)):
@@ -17,6 +17,3 @@ class concecionario:
             if matriz_para_almacenar_productos_disponibles:
                 productos_disponibles.append(matriz_para_almacenar_productos_disponibles)
         return productos_disponibles            
-                     
-                
-            
